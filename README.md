@@ -1,4 +1,4 @@
-# Kotlin Sudoku Solver
+# Sudo gamee
 
 This is a Sudoku game solver built with [Kotlin](https://kotlinlang.org/).
 
